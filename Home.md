@@ -3,7 +3,7 @@ XBeach_GPU is a lightweight version of the [XBeack model](https://oss.deltares.n
 
 You may want to visit these pages:
 
-* Features
+* [Features](#)
 * Download
 * Instruction to compile in Windows, Linux and Mac
 * How to run the model
