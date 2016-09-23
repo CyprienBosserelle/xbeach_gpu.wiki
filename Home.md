@@ -6,4 +6,4 @@ You may want to visit these pages:
 * [Features](Features)
 * Instruction to compile in Windows, Linux and Mac
 * How to run the model
-* Frequently Asked Questions
+* [Frequently Asked Questions](FAQ)
