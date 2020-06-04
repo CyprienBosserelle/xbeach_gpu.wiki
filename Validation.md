@@ -1,8 +1,10 @@
                        
 # Validation against the original XBeach
 
-## Waves
 Xbeach is much more flexible and has a lot more [features](features) than XBeach_GPU. XBeach is also more precise than XBeach_GPU. This is due to the fact that XBeach _GPU uses float decimal numbers rather than doubles. This results in the systematic introduction of a 10<sup>-7</sup> error in all the variable in the model. Some of the output variable accumulate this error via advection schemes and other post processes. The table below list the difference between variable calculated by XBeach and XBeach_GPU.
+## Waves
+
+## Hydrodynamics
 <table class="wiki-content-table">
 <tr>
 <td>Variable Name</td>
